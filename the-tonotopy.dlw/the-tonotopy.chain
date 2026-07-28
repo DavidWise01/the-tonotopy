@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1764
+slug  : the-tonotopy
+seal  : d8ac32bf12e19bdc141de074e16ab6111785b32e40506bdbc30fd45c08896a57
+prev  : 8814cf9311cbd174ba962bdda3e76f955b19c11229ab8ca051cfdaf9db7bc9df
+link  : ff1c874af401416bf1d98a060e4f813af8fdd2865d7080c9cc9741a1818d279a
+head  : 5da2aba43a5025fff575a60c7ab4d5d4591cd735b51bc201bad5f2616641bb51
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
